@@ -11,7 +11,7 @@ interface AuthLayoutProps {
   children: ReactNode;
 }
 
-
+//updating auth layout
 export default function AuthLayout({ active, title, subtitle, children }: AuthLayoutProps) {
   const tab = (key: AuthLayoutProps["active"], label: string, href: string) => (
     <Link

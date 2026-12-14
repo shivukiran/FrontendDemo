@@ -6,6 +6,8 @@ const badges = [
   { icon: Radar, text: "24/7 Fraud Monitoring" },
 ];
 
+
+//updating heropanel
 export default function HeroPanel() {
   return (
     <section className="relative flex flex-col overflow-hidden bg-navy-900 px-6 py-10 text-white sm:px-12 lg:min-h-screen lg:px-[100px] lg:py-[100px]">
